@@ -96,7 +96,8 @@ I'm currently focused on:
 
 ---
 
-## 🚀 Current Focus
+## 🚀 Current Focus is 
+
 
 ```text
 Flutter & Dart

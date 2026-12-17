@@ -7,7 +7,7 @@
 
 **Software Engineering Student | University of Dodoma (UDOM)**
 
-Building practical mobile experiences through software engineering.
+Building practical mobile experiences through software engineering methodologies.
 
 <p>
   <img src="https://img.shields.io/github/followers/philipo778?label=GitHub%20Followers&style=flat-square&logo=github" />

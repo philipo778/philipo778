@@ -87,8 +87,6 @@ My goal is to grow into a skilled software engineer capable of transforming idea
 
 **Currently learning:** MySQL and database engineering.
 
----
-
 ## 🚀 Current Engineering Focus
 
 I'm continuously developing my skills in mobile application engineering, with particular attention to:
